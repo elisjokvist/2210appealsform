@@ -1,0 +1,22 @@
+{
+  "StudentName": "Student McStudent",
+  "StudentEmail": "t00246800@mytru.ca",
+  "StudentPhone": "778 787 7887",
+  "StudentID": "t00246800",
+  "CourseNum": "COMP 1100",
+  "CourseTitle": "Intro To Programming",
+  "InstructorName": "Dr Prof",
+  "AppealSummary": "Blah blah blah.",
+  "Step1Outcome": "Blah blah blah.",
+  "Step2Name": "Chair Chairname",
+  "Step2Outcome": "Blah blah.",
+  "Step3Name": "Dean Deanname",
+  "Step3Outcome": "Blah blah blah.",
+  "ResolutionSought": "Blah blah. Blah.",
+  "Signature": "Student McStudent",
+  "SubmissionDate": "2014-10-02T00:00:00",
+  "Semester": "",
+  "Year": "",
+  "OLDate": "01/01/26",
+  "Stage": 3
+}

@@ -1,0 +1,22 @@
+{
+  "StudentName": "Howl Doucette",
+  "StudentEmail": "t00000010@mytru.ca",
+  "StudentPhone": "250 396 3598",
+  "StudentID": "t00000010",
+  "CourseNum": "COMP 1110",
+  "CourseTitle": "Intro to Computers",
+  "InstructorName": "Dr Prof",
+  "AppealSummary": "summary summary summary",
+  "Step1Outcome": "description",
+  "Step2Name": "Dr Chair",
+  "Step2Outcome": "description",
+  "Step3Name": "Dr Dean",
+  "Step3Outcome": "description",
+  "ResolutionSought": "resolution",
+  "Signature": "Howl Doucette",
+  "Semester": "Winter",
+  "Year": "2026",
+  "OLDate": "",
+  "SubmissionDate": "2026-04-06T00:00:00-07:00",
+  "Stage": 3
+}

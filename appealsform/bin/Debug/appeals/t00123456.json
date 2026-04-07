@@ -1,0 +1,22 @@
+{
+  "StudentName": "Namey McName",
+  "StudentEmail": "t00123456@mytru.ca",
+  "StudentPhone": "250 255 2525",
+  "StudentID": "t00123456",
+  "CourseNum": "COMP 4000",
+  "CourseTitle": "Hard Computer Stuff",
+  "InstructorName": "Dr Professor",
+  "AppealSummary": "appeal stuff",
+  "Step1Outcome": "step 1 outcome",
+  "Step2Name": "Chair Nameson",
+  "Step2Outcome": "step 2 outcome",
+  "Step3Name": "Dean Namename",
+  "Step3Outcome": "step 3 outcome",
+  "ResolutionSought": "resolved",
+  "Signature": "Namey McName",
+  "SubmissionDate": "2017-04-21T00:00:00",
+  "Semester": "Winter",
+  "Year": "2017",
+  "OLDate": "",
+  "Stage": 3
+}

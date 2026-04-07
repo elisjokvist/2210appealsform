@@ -1,0 +1,22 @@
+{
+  "StudentName": "Fake Name",
+  "StudentEmail": "t00101010@mytru.ca",
+  "StudentPhone": "250 224 4422",
+  "StudentID": "t00101010",
+  "CourseNum": "COMP 2210",
+  "CourseTitle": "Programming Methods",
+  "InstructorName": "Dr Brown",
+  "AppealSummary": "Blah blah blah, blah blah blah. Blah blah blah. Blah blah. Blah blah blah blah.",
+  "Step1Outcome": "Blah blah blah, blah blah blah. Blah blah blah. Blah blah. Blah blah blah blah.",
+  "Step2Name": "Chair FakeName",
+  "Step2Outcome": "Blah blah blah, blah blah blah. Blah blah blah. Blah blah. Blah blah blah blah.",
+  "Step3Name": "Dean Fakename",
+  "Step3Outcome": "Blah blah blah, blah blah blah. Blah blah blah. Blah blah. Blah blah blah blah.",
+  "ResolutionSought": "Blah blah blah, blah blah blah. Blah blah blah. Blah blah. Blah blah blah blah.",
+  "Signature": "Fake Name",
+  "SubmissionDate": "2025-03-12T00:00:00",
+  "Semester": "Winter",
+  "Year": "2025",
+  "OLDate": "",
+  "Stage": 3
+}

@@ -1,0 +1,22 @@
+{
+  "StudentName": "Anne Onymous",
+  "StudentEmail": "t00000002@mytru.ca",
+  "StudentPhone": "250 020 2000",
+  "StudentID": "t00000002",
+  "CourseNum": "COMP 2920",
+  "CourseTitle": "Software Architecture and Design",
+  "InstructorName": "Dr Doctor",
+  "AppealSummary": "blah blah blah",
+  "Step1Outcome": "blah",
+  "Step2Name": "Chair ChaiseLongue",
+  "Step2Outcome": "blah blah",
+  "Step3Name": "Dean Something",
+  "Step3Outcome": "blah blah",
+  "ResolutionSought": "blah blah",
+  "Signature": "Anne Onymous",
+  "Semester": "Summer",
+  "Year": "1999",
+  "OLDate": "",
+  "SubmissionDate": "1999-06-02T00:00:00",
+  "Stage": 3
+}

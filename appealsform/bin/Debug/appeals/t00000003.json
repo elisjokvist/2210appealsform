@@ -1,0 +1,22 @@
+{
+  "StudentName": "A N Other",
+  "StudentEmail": "t00000003@mytru.ca",
+  "StudentPhone": "250 888 7777",
+  "StudentID": "t00000003",
+  "CourseNum": "COMP 2230",
+  "CourseTitle": "Data Structures",
+  "InstructorName": "Dr Doctor",
+  "AppealSummary": "blah blah",
+  "Step1Outcome": "blah blah",
+  "Step2Name": "Chair ChaiseLongue",
+  "Step2Outcome": "blah blah",
+  "Step3Name": "Dean Dean",
+  "Step3Outcome": "blah",
+  "ResolutionSought": "blah blah",
+  "Signature": "A N Other",
+  "Semester": "Summer",
+  "Year": "2021",
+  "OLDate": "",
+  "SubmissionDate": "2021-04-02T00:00:00",
+  "Stage": 3
+}

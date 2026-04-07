@@ -1,0 +1,22 @@
+{
+  "StudentName": "Test Test",
+  "StudentEmail": "t00000006@mytru.ca",
+  "StudentPhone": "250 542 9878",
+  "StudentID": "t00000006",
+  "CourseNum": "MATH 1700",
+  "CourseTitle": "Discrete Math",
+  "InstructorName": "Dr Doctor",
+  "AppealSummary": "aaaaaaa",
+  "Step1Outcome": "aaaa",
+  "Step2Name": "Chair Test",
+  "Step2Outcome": "aaaaaaaaaa",
+  "Step3Name": "Dean Test",
+  "Step3Outcome": "aaaaaaaaaaa",
+  "ResolutionSought": "aaaaaaaaaa",
+  "Signature": "Test Test",
+  "SubmissionDate": "2017-08-01T00:00:00",
+  "Semester": "Summer",
+  "Year": "2017",
+  "OLDate": "",
+  "Stage": 3
+}

@@ -1,0 +1,22 @@
+{
+  "StudentName": "Brad Majors",
+  "StudentEmail": "t00000011@mytru.ca",
+  "StudentPhone": "369 208 3579",
+  "StudentID": "t00000011",
+  "CourseNum": "BIOL 4400",
+  "CourseTitle": "The Secrets Of Life Itself",
+  "InstructorName": "Dr Frankenfurter",
+  "AppealSummary": "summary summary summary",
+  "Step1Outcome": "",
+  "Step2Name": null,
+  "Step2Outcome": null,
+  "Step3Name": null,
+  "Step3Outcome": null,
+  "ResolutionSought": null,
+  "Signature": null,
+  "Semester": "Summer",
+  "Year": "2022",
+  "OLDate": "",
+  "SubmissionDate": "2026-04-06T00:00:00-07:00",
+  "Stage": 1
+}

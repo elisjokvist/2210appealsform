@@ -1,0 +1,22 @@
+{
+  "StudentName": "FirstName LastName",
+  "StudentEmail": "t00123123@mytru.ca",
+  "StudentPhone": "250 250 2500",
+  "StudentID": "t00123123",
+  "CourseNum": "COMP 2130",
+  "CourseTitle": "Computer Stuff",
+  "InstructorName": "Dr Professor",
+  "AppealSummary": "appeal sumamry",
+  "Step1Outcome": "description",
+  "Step2Name": "Chair Name",
+  "Step2Outcome": "description",
+  "Step3Name": "Dean Name",
+  "Step3Outcome": "description",
+  "ResolutionSought": "resolution",
+  "Signature": "Firstname Lastname",
+  "SubmissionDate": "2019-04-01T00:00:00",
+  "Semester": "Winter",
+  "Year": "2019",
+  "OLDate": "",
+  "Stage": 3
+}

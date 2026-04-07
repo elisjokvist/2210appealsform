@@ -1,0 +1,22 @@
+{
+  "StudentName": "Please Run",
+  "StudentEmail": "t00000005@mytru.ca",
+  "StudentPhone": "250 222 3333",
+  "StudentID": "t00000005",
+  "CourseNum": "COMP 2210",
+  "CourseTitle": "Programming Methods",
+  "InstructorName": "Dr Brown",
+  "AppealSummary": "blah",
+  "Step1Outcome": "blah",
+  "Step2Name": "Chair Name",
+  "Step2Outcome": "blah",
+  "Step3Name": "Dean Name",
+  "Step3Outcome": "blah",
+  "ResolutionSought": "blah",
+  "Signature": "Please Run",
+  "SubmissionDate": "2026-03-10T00:00:00",
+  "Semester": "Summer",
+  "Year": "2026",
+  "OLDate": "",
+  "Stage": 3
+}

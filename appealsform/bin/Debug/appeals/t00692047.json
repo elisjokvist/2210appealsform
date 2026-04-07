@@ -1,0 +1,22 @@
+{
+  "StudentName": "Eli Sjokvist",
+  "StudentEmail": "t00692047@mytru.ca",
+  "StudentPhone": "250 299 6774",
+  "StudentID": "T00692047",
+  "CourseNum": "COMP 2210",
+  "CourseTitle": "Programming Methods",
+  "InstructorName": "Dr Brown",
+  "AppealSummary": "summary here",
+  "Step1Outcome": "desc",
+  "Step2Name": "Dr Chair",
+  "Step2Outcome": "desc",
+  "Step3Name": "Dr Dean",
+  "Step3Outcome": "desc",
+  "ResolutionSought": "desc",
+  "Signature": "Eli Sjokvist",
+  "Semester": "Winter",
+  "Year": "2026",
+  "OLDate": "",
+  "SubmissionDate": "2026-04-06T00:00:00-07:00",
+  "Stage": 1
+}

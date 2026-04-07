@@ -1,0 +1,22 @@
+{
+  "StudentName": "Jane Doe",
+  "StudentEmail": "t00654321@mytru.ca",
+  "StudentPhone": "778 788 8778",
+  "StudentID": "t00654321",
+  "CourseNum": "MATH 2200",
+  "CourseTitle": "Hard Math Stuff",
+  "InstructorName": "Dr Doctor",
+  "AppealSummary": "Appeal summary appeal summary appeal summary here",
+  "Step1Outcome": "This is a description of the outcome of my communication with this individual, and/or attached copies of related communications.",
+  "Step2Name": "Associate Director Smith",
+  "Step2Outcome": "This is a description of the outcome of my communicaiton with the Associate Director of OL Program Delivery.",
+  "Step3Name": "Designate Name",
+  "Step3Outcome": "This is a desciption of the outcome of my communication with the designate.",
+  "ResolutionSought": "This is a description of the resolution I am seeking.",
+  "Signature": "Jane Doe",
+  "SubmissionDate": "2012-05-05T00:00:00",
+  "Semester": "Winter",
+  "Year": "2026",
+  "OLDate": "",
+  "Stage": 3
+}
